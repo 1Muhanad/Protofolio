@@ -1,6 +1,28 @@
-# Muhanad Portfolio — React + Tailwind CSS
+# Muhanad Portfolio
 
-Portfolio structure:
+A modern and responsive personal portfolio built with React and Tailwind CSS.
+
+## Tech Stack
+
+- React
+- Vite
+- Tailwind CSS
+- JavaScript
+- Lucide React
+
+## Features
+
+- Responsive design
+- Modern dark UI
+- Smooth scrolling
+- Animated hero section
+- Projects showcase
+- Skills section
+- Contact section
+- Downloadable CV
+- Mobile navigation
+
+## Project Structure
 
 ```text
 src/
@@ -18,27 +40,3 @@ src/
 ├── main.jsx
 └── index.css
 ```
-
-## Run
-
-```bash
-npm install
-npm run dev
-```
-
-## Build
-
-```bash
-npm run build
-```
-
-## Important files
-
-- `src/data/portfolio.js` → projects and skills
-- `src/components/Hero/Hero.jsx` → hero content
-- `src/components/Projects/Projects.jsx` → project cards
-- `src/index.css` → Tailwind entry + global styles
-- `public/avatar.png` → your profile photo
-- `public/cv.pdf` → your CV
-
-Replace project images inside `public/projects/` and update links/email/social URLs.
