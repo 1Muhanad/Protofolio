@@ -1,8 +1,38 @@
 import { BriefcaseBusiness, FolderGit2, MapPin } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 
 export default function About() {
+  const aboutRef = useRef(null) ; 
+  const [isVisible , setIsVisible] = useState(false)
+
+   useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      {
+        threshold: 0.2,
+      }
+    );
+
+    if (aboutRef.current) {
+      observer.observe(aboutRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
-    <section id="about" className="mx-auto w-[90%] max-w-[1120px] py-24">
+    <section id="about" ref={aboutRef} 
+    className={`mx-auto w-[90%] max-w-[1120px] py-24 transition-all duration-700 ease-out ${
+        isVisible
+          ? "translate-y-0 opacity-100"
+          : "translate-y-20 opacity-0"
+      }`}
+    >
       <SectionTitle
         number="01"
         eyebrow="GET TO KNOW ME"

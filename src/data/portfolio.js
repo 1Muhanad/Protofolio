@@ -2,7 +2,7 @@ export const projects = [
   {
     title: "Food Delivery",
     description:
-      "Responsive food delivery platform with cart, search, localization and RTL support.",
+      "A modern and responsive food delivery website built with React.js, designed to provide users with a smooth and simple food ordering experience. The website includes a clean and user-friendly interface, food categories, product details, shopping cart functionality, and a responsive layout optimized for both desktop and mobile devices.",
     tech: ["React", "Vite", "i18next"],
     image: "../../public/food-delivery.png",
     live: "https://food-delivery-six-orcin.vercel.app/",
@@ -11,20 +11,11 @@ export const projects = [
   {
     title: "E-Commerce",
     description:
-      "Modern shopping experience with product filtering, cart and checkout flow.",
+      "A modern and responsive e-commerce website built with React.js, providing users with a smooth and intuitive online shopping experience. The website includes product browsing, categories, product details, shopping cart functionality, and a clean responsive interface designed to work seamlessly across desktop and mobile devices.",
     tech: ["React", "CSS", "Context API"],
-    image: "/projects/ecommerce.jpg",
+    image: "../../public/ec.png",
     live: "ecommerce-muhanad.vercel.app",
     github: "#https://github.com/1Muhanad/Ecommerce",
-  },
-  {
-    title: "Promptopia",
-    description:
-      "A modern AI prompt-sharing platform built for discovering, creating, and sharing creative prompts with a clean and responsive interface.",
-    tech: ["React", "Vite", "Tailwind CSS"],
-    image: "../../public/propotpia.png",
-    live: "https://pomptoia.vercel.app/",
-    github: "#",
   },
 ];
 
