@@ -1,5 +1,5 @@
 import { ArrowRight, Github, Linkedin, Mail } from "lucide-react";
-
+import Me from '../../../public/Images/avatar.png'
 export default function Hero() {
   return (
     <section
@@ -78,7 +78,7 @@ export default function Hero() {
           "
         >
           <img
-            src="/avatar.png"
+            src={Me}
             alt="Muhanad"
             className="
               absolute
